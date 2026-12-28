@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>Pradeep R | Personal Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #e8edf7;
+      background: #0b1020;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,16,32,.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid #202a42;
+    }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-size: 1.25rem; font-weight: 800; color: #fff; }
+    .logo span { color: #73a7ff; }
+    .nav-links { display: flex; gap: 22px; list-style: none; font-size: .95rem; color: #b9c5da; }
+    .nav-links a:hover { color: #73a7ff; }
+    .hero { padding: 100px 0 85px; display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; gap: 45px; }
+    .eyebrow { color: #83adff; text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; font-weight: 700; }
+    h1 { color: #fff; font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 1.08; margin: 15px 0; }
+    h1 span { color: #73a7ff; }
+    .hero p { max-width: 620px; color: #b9c5da; font-size: 1.08rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 28px; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 9px; font-weight: 700; background: #73a7ff; color: #071020; }
+    .btn.secondary { color: #dce7fa; background: transparent; border: 1px solid #40506e; }
+    .profile-card {
+      min-height: 290px; border: 1px solid #263653; border-radius: 22px;
+      background: linear-gradient(145deg, #172744, #11192d);
+      display: grid; place-items: center; text-align: center; padding: 30px;
+      box-shadow: 0 25px 70px rgba(0,0,0,.25);
+    }
+    .avatar { width: 115px; height: 115px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto 17px; background: #294875; color: #fff; font-size: 2.4rem; font-weight: 800; border: 4px solid #73a7ff; }
+    .profile-card h2 { color: #fff; font-size: 1.4rem; }
+    .profile-card p { color: #aab9d1; margin-top: 5px; }
+    section { padding: 65px 0; }
+    .section-title { color: #fff; font-size: 2rem; margin-bottom: 12px; }
+    .section-intro { color: #aab9d1; margin-bottom: 28px; max-width: 700px; }
+    .about-box, .card { background: #111a2d; border: 1px solid #24324c; border-radius: 15px; padding: 25px; }
+    .about-box p { color: #bdc9dc; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card h3 { color: #fff; margin-bottom: 8px; }
+    .card p { color: #aab9d1; font-size: .95rem; }
+    .tag { display: inline-block; margin: 7px 5px 0 0; padding: 6px 10px; border-radius: 20px; background: #1c2d4b; color: #bcd4ff; font-size: .82rem; }
+    .contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+    footer { border-top: 1px solid #202a42; padding: 24px 0; text-align: center; color: #8291aa; font-size: .9rem; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding: 70px 0 55px; }
+      .profile-card { min-height: 240px; }
+      .grid { grid-template-columns: 1fr; }
+      .nav-links { gap: 12px; font-size: .82rem; }
+      .logo { font-size: 1.05rem; }
+    }
+    @media (max-width: 430px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 15px 0; }
+      .nav-links { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">PR<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container hero" id="home">
+      <div>
+        <div class="eyebrow">Welcome to my portfolio</div>
+        <h1>Hi, I'm <span>Pradeep R</span></h1>
+        <p>I'm a Computer Science student interested in web development, programming and building useful technology projects.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">View My Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div>
+          <div class="avatar">PR</div>
+          <h2>Pradeep R</h2>
+          <p>MSc Computer Science Student</p>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-intro">A short introduction about my education and interests.</p>
+        <div class="about-box">
+          <p>I am pursuing MSc Computer Science and developing my knowledge in programming, databases and web technologies. I enjoy learning new concepts and applying them through practical projects. My goal is to improve my technical skills and grow as a software professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-intro">Technologies and concepts I am learning and practising.</p>
+        <div class="about-box">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Python</span>
+          <span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">Flask</span>
+          <span class="tag">Problem Solving</span><span class="tag">Web Development</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-intro">A few project ideas and academic works.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Student Support Chatbot</h3>
+            <p>A chatbot concept to help students find answers to common college-related questions.</p>
+          </article>
+          <article class="card">
+            <h3>Staff Event Management</h3>
+            <p>A web application concept for creating, viewing, updating and deleting staff events.</p>
+          </article>
+          <article class="card">
+            <h3>Personal Website</h3>
+            <p>A responsive static website built with HTML and CSS to present my profile and work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="about-box contact">
+          <div>
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-intro" style="margin-bottom:0">Have a project idea or want to connect? Send me an email.</p>
+          </div>
+          <a class="btn" href="mailto:your-email@example.com">Email Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Pradeep R. Personal Portfolio. Built with HTML &amp; CSS.</div>
+  </footer>
+</body>
+</html>
